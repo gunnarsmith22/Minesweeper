@@ -19,21 +19,55 @@ A playable Minesweeper built with Java, object-oriented design, and core data st
 - JDK 17 or newer
 - Maven (optional, only needed to run the tests)
 
+## Download
+
+Clone the repository with Git:
+
+```bash
+git clone https://github.com/gunnarsmith22/REPO-NAME.git
+cd REPO-NAME
+```
+
+Or click the green **Code** button on GitHub, choose **Download ZIP**, unzip it, and open a terminal in the extracted folder.
+
+Make sure you have JDK 17 or newer installed. You can check with:
+
+```bash
+java -version
+```
+
 ## How to Run
 
-**GUI**
+### Windows (Command Prompt)
+
+```bat
+mkdir out
+javac -d out src\main\java\*.java
+java -cp out MinesweeperGUI
+```
+
+For the console version:
+
+```bat
+java -cp out Minesweeper
+```
+
+### macOS / Linux
+
 ```bash
 mkdir -p out
 javac -d out src/main/java/*.java
 java -cp out MinesweeperGUI
 ```
 
-**Console**
+For the console version:
+
 ```bash
 java -cp out Minesweeper
 ```
 
-**Tests**
+### Tests (all platforms, requires Maven)
+
 ```bash
 mvn test
 ```
