@@ -104,7 +104,7 @@ public class MinesweeperGUI extends JFrame {
     }
 
     private JMenuBar buildMenuBar() {
-        JMenu gameMenu = new JMenu("Game");
+        JMenu gameMenu = new JMenu("Game Menu");
 
         JMenuItem newGame = new JMenuItem("New Game");
         newGame.addActionListener(e -> startNewGame(difficulty));
