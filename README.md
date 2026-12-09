@@ -2,7 +2,7 @@
 
 A playable Minesweeper built with Java, object-oriented design, and core data structures. It ships with a Swing GUI and a console version that share the same game engine.
 
-[Minesweeper screenshot](docs/screenshot.png)
+![Minesweeper screenshot](docs/screenshot.png)
 
 ## Features
 
